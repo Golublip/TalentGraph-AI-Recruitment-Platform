@@ -1,0 +1,293 @@
+[
+  {
+    "candidate_id": "CAND_0007353",
+    "name": "Aarav Subramanian",
+    "title": "Frontend Engineer",
+    "years_of_experience": 9.9,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (20.9 yrs) exceeds profile YoE (9.9 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0008960",
+    "name": "Meera Naidu",
+    "title": "Graphic Designer",
+    "years_of_experience": 10.3,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (22.6 yrs) exceeds profile YoE (10.3 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0010294",
+    "name": "Reyansh Nair",
+    "title": ".NET Developer",
+    "years_of_experience": 8.0,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (18.3 yrs) exceeds profile YoE (8.0 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0016000",
+    "name": "Aarav Bansal",
+    "title": "Full Stack Developer",
+    "years_of_experience": 2.0,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0018515",
+    "name": "Aarohi Dalal",
+    "title": "Marketing Manager",
+    "years_of_experience": 8.5,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (17.6 yrs) exceeds profile YoE (8.5 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0019480",
+    "name": "Priya Bhatia",
+    "title": "NLP Engineer",
+    "years_of_experience": 2.8,
+    "reasons": [
+      "career history sum (7.2 yrs) exceeds profile YoE (2.8 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0035104",
+    "name": "Ayaan Chopra",
+    "title": "Software Engineer",
+    "years_of_experience": 5.5,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (13.5 yrs) exceeds profile YoE (5.5 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0037000",
+    "name": "Nikhil Mittal",
+    "title": "Search Engineer",
+    "years_of_experience": 2.7,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (6.2 yrs) exceeds profile YoE (2.7 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0037539",
+    "name": "Aryan Subramanian",
+    "title": "Project Manager",
+    "years_of_experience": 4.9,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (9.6 yrs) exceeds profile YoE (4.9 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0040075",
+    "name": "Aditya Singh",
+    "title": "Marketing Manager",
+    "years_of_experience": 15.0,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (30.4 yrs) exceeds profile YoE (15.0 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0040853",
+    "name": "Manish Hegde",
+    "title": "Operations Manager",
+    "years_of_experience": 1.1,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (5.1 yrs) exceeds profile YoE (1.1 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0042453",
+    "name": "Sanjay Bhatia",
+    "title": "Marketing Manager",
+    "years_of_experience": 4.2,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (8.2 yrs) exceeds profile YoE (4.2 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0043721",
+    "name": "Ela Patel",
+    "title": "Sales Executive",
+    "years_of_experience": 4.5,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (9.0 yrs) exceeds profile YoE (4.5 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0046649",
+    "name": "Anil Kumar",
+    "title": "Business Analyst",
+    "years_of_experience": 3.8,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0053734",
+    "name": "Priya Chowdary",
+    "title": "Sales Executive",
+    "years_of_experience": 8.6,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (18.4 yrs) exceeds profile YoE (8.6 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0055685",
+    "name": "Anjali Dalal",
+    "title": "Customer Support",
+    "years_of_experience": 1.4,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (5.3 yrs) exceeds profile YoE (1.4 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0056983",
+    "name": "Arnav Mittal",
+    "title": "Accountant",
+    "years_of_experience": 12.3,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0057711",
+    "name": "Vivaan Gupta",
+    "title": "Java Developer",
+    "years_of_experience": 7.7,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (15.0 yrs) exceeds profile YoE (7.7 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0060642",
+    "name": "Neha Krishnan",
+    "title": "Frontend Engineer",
+    "years_of_experience": 3.0,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0061722",
+    "name": "Arjun Trivedi",
+    "title": "Software Engineer",
+    "years_of_experience": 6.8,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0063888",
+    "name": "Divya Mittal",
+    "title": ".NET Developer",
+    "years_of_experience": 2.4,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0064077",
+    "name": "Aisha Chowdary",
+    "title": "Project Manager",
+    "years_of_experience": 10.1,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (19.8 yrs) exceeds profile YoE (10.1 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0065710",
+    "name": "Dhruv Gupta",
+    "title": "Marketing Manager",
+    "years_of_experience": 4.4,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (9.5 yrs) exceeds profile YoE (4.4 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0070189",
+    "name": "Ananya Arora",
+    "title": "Operations Manager",
+    "years_of_experience": 6.9,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (14.4 yrs) exceeds profile YoE (6.9 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0070429",
+    "name": "Amit Singh",
+    "title": "Software Engineer",
+    "years_of_experience": 8.1,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0073853",
+    "name": "Arnav Pillai",
+    "title": "Operations Manager",
+    "years_of_experience": 8.0,
+    "reasons": [
+      "5 expert skills with 0 duration"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0077239",
+    "name": "Ritu Bose",
+    "title": "Content Writer",
+    "years_of_experience": 7.6,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (15.0 yrs) exceeds profile YoE (7.6 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0084182",
+    "name": "Ved Malhotra",
+    "title": "Civil Engineer",
+    "years_of_experience": 12.7,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (24.9 yrs) exceeds profile YoE (12.7 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0093364",
+    "name": "Amit Agarwal",
+    "title": "Business Analyst",
+    "years_of_experience": 7.9,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (17.5 yrs) exceeds profile YoE (7.9 yrs)"
+    ]
+  },
+  {
+    "candidate_id": "CAND_0093547",
+    "name": "Arnav Ghosh",
+    "title": "Senior Machine Learning Engineer",
+    "years_of_experience": 2.9,
+    "reasons": [
+      "job duration exceeds total years of experience",
+      "career history sum (6.2 yrs) exceeds profile YoE (2.9 yrs)"
+    ]
+  }
+]

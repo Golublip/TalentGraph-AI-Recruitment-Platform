@@ -1,0 +1,22 @@
+# TalentGraph AI — Git Ignore
+
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local model weights
+models/
+
+# Dataset files (large files)
+data/candidates.jsonl
+data/similarities_cache.pkl.gz
+
+# Outputs
+submission/ranked_candidates.csv
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

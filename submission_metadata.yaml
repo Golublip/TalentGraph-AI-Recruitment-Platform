@@ -1,0 +1,64 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled in for the TalentGraph AI team entry.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "TalentGraph AI"
+primary_contact:
+  name: "Gauhar Ali"
+  email: "gauharali5550@gmail.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Gauhar Ali"
+    email: "gauharali5550@gmail.com"
+    role: "Lead ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/gauharali/talentgraph-ai"
+sandbox_link: "https://huggingface.co/spaces/gauharali/talentgraph-ai-dashboard"
+reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --out ./submission/ranked_candidates.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Intel Core i7 Machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.13.1"
+  os: "Windows 11 Home"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 3
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Claude"
+
+ai_usage_summary: |
+  Used Gemini for coding assistance and architectural design. Used Claude for refactoring and document review. No candidate data was transmitted to public APIs; the SentenceTransformer runs entirely on local CPU weights.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  A two-stage hybrid ranking system for founding-team Senior AI Engineers. First-stage (L1) fast filtering removes impossible honeypots (release date inconsistencies) and non-technical keyword-stuffers (HR, Marketing, Writers). Second-stage (L2) semantic scoring embeds candidates using local SentenceTransformers (all-MiniLM-L6-v2) on CPU. Final candidate score combines semantic similarity, career stability (average tenure), promotions, platform activity (response rates, recency), and recruiter constraints. Tie-breakers are resolved via alphabetical candidate IDs. Runs in under 0.2s with cached similarities.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
