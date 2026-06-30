@@ -1,0 +1,85 @@
+{
+  "cover_page": {
+    "team_name": "TalentGraph AI",
+    "team_leader_name": "Gauhar Ali",
+    "problem_statement": "Traditional Applicant Tracking Systems (ATS) fail because they rely on shallow keyword matching, leading to high false positive rates from keyword-stuffer resumes and false negative rates where qualified candidates are excluded due to lexical mismatch. TalentGraph AI replaces keywords with agentic candidate understanding, analyzing career trajectory, stability, behavioral signals, and local semantic embeddings to deliver trusted, ranked candidates."
+  },
+  "solution_overview": {
+    "proposed_solution": "A hybrid two-stage (L1/L2) candidate discovery and ranking system. Stage 1 (L1) handles high-throughput cleaning, removing anomaly/honeypot profiles (future dates/impossible tenures) and non-technical profiles. Stage 2 (L2) computes multi-dimensional composite scores integrating semantic match (SentenceTransformer all-MiniLM-L6-v2), career trajectory (tenure, promotion speed), platform responsiveness, update recency, and technical skill matches.",
+    "differentiators": "1. Dual-stage local CPU-efficient embedding pipeline executing in under 2 minutes for 100k candidates. 2. Anomaly/honeypot resistance using temporal consistency graphs. 3. Explainable recruiter reasoning agent that explains candidate rank mathematically and textually. 4. Fully interactive Streamlit dashboard."
+  },
+  "jd_understanding": {
+    "key_requirements": [
+      "Senior AI Engineer",
+      "Founding Team position",
+      "Pune/Noida, India (Hybrid)",
+      "5-9 years of experience",
+      "Deep ML depth (embeddings, retrieval, ranking, LLMs, fine-tuning)",
+      "Production vector database experience"
+    ],
+    "candidate_signals": "Average tenure, total professional experience, promotion velocity, platform response rate, profile update recency, skill match coverage, and semantic description alignment.",
+    "beyond_keywords": "By converting job descriptions and candidate profiles (experience descriptions, summaries, headlines) into dense vector spaces using local all-MiniLM-L6-v2. This captures semantic search concepts (e.g. mapping 'information retrieval' to 'semantic search' or 'vector search' without explicit string matches)."
+  },
+  "ranking_methodology": {
+    "retrieval_pipeline": "Stage 1 (L1 Filter) parses candidate JSONL, validates temporal data (checks for future end dates > 2026, negative durations), and excludes non-technical title stuffers. Stage 2 (L2 Ranker) calculates vector similarity on local CPU, then aggregates normalized career metrics.",
+    "models_and_algorithms": [
+      "all-MiniLM-L6-v2 SentenceTransformer (for local dense vector embeddings)",
+      "Cosine Similarity (for semantic match scoring)",
+      "Min-Max Normalization (for mapping disparate signals)",
+      "Deterministic lexicographical ID sorting (for tie-breaker safety)"
+    ],
+    "signal_combination": "Final Score = 0.35 * Semantic + 0.20 * Trajectory + 0.15 * Responsiveness + 0.10 * Recency + 0.10 * Skills + 0.10 * Recruiter Adjustment."
+  },
+  "explainability": {
+    "ranking_explanations": "The CandidateReasoner generates structured descriptions detailing why a candidate is ranked at a specific position, breaking down their strengths (e.g., tenure length, specific skill matches) and areas where they fell short of higher-ranked peers.",
+    "hallucination_prevention": "Built on a deterministic system. The reasoner does not generate free-form text from LLMs; instead, it uses a rule-based logic engine grounded directly in the structured candidate data fields (total YoE, average tenure, exact matching skills).",
+    "profile_validation": "Schema validation is performed via candidate_schema.json, and temporal validations verify start and end dates across all job experiences to reject impossible profile histories."
+  },
+  "workflow": {
+    "end_to_end_process": "1. Job Description is parsed and embedded using the local SentenceTransformer. 2. Candidate pool is parsed through a streaming JSONL parser. 3. L1 filter checks temporal consistency and excludes honeypots/non-technical roles. 4. L2 ranker runs local embeddings on high-potential profiles and calculates cosine similarity. 5. Scoring module calculates normalized sub-scores (Trajectory, Responsiveness, Recency, Skills). 6. Final scores are sorted with a 4-decimal round and candidate_id tie-breaker. 7. Explanations are generated and saved to a validated CSV. 8. Recruiter interacts with results via the Streamlit UI."
+  },
+  "system_architecture": {
+    "architecture_description": "The system consists of a data ingestion layer, a local CPU embedding inference layer, a multi-dimensional ranking core, a deterministic explanation engine, and a frontend dashboard (FastAPI + Streamlit).",
+    "mermaid_diagram": "flowchart TD\n    JD[Job Description] --> Embedder[local all-MiniLM-L6-v2]\n    Cands[candidates.jsonl] --> Parser[L1 Ingestion & Temporal Filter]\n    Parser --> L1_Filter{Is Tech & Valid?}\n    L1_Filter -- No --> Drop[Drop Candidate]\n    L1_Filter -- Yes --> Embedder\n    Embedder --> Cosine[Cosine Similarity Calculator]\n    Cosine --> Scorer[L2 Composite Scorer]\n    Scorer --> Sorter[Sorted Tie-Breaker (Rounded to 4 Decimals)]\n    Sorter --> Reasoner[Explanation Engine]\n    Reasoner --> CSV[submission/ranked_candidates.csv]\n    CSV --> UI[Streamlit Recruiter Dashboard]"
+  },
+  "results": {
+    "performance_results": "Evaluates 100,000 candidates and filters down to 487 high-potential profiles on-the-fly, generating embeddings and ranking them in 107.79 seconds on a standard 8-core CPU.",
+    "runtime_constraints": "Fits within the hackathon's strict 5-minute offline limit without requiring cloud GPUs or network access."
+  },
+  "technologies": {
+    "stack": [
+      {
+        "technology": "Python / PyTorch",
+        "purpose": "Core runtime for machine learning operations.",
+        "why_selected": "Standard platform for SentenceTransformer models with strong native support."
+      },
+      {
+        "technology": "Sentence-Transformers (all-MiniLM-L6-v2)",
+        "purpose": "Local vector embedding generation.",
+        "why_selected": "High performance on CPU with 384-dimensional dense embeddings."
+      },
+      {
+        "technology": "Streamlit",
+        "purpose": "Recruiter Dashboard interface.",
+        "why_selected": "Rapid development of beautiful interactive UIs with native plotting."
+      },
+      {
+        "technology": "FastAPI",
+        "purpose": "Backend API layer.",
+        "why_selected": "Asynchronous, high-performance web service to power integrations."
+      }
+    ]
+  },
+  "submission_assets": {
+    "github": "https://github.com/Golublip/TalentGraph-AI-Recruitment-Platform.git",
+    "video": "https://github.com/Golublip/TalentGraph-AI-Recruitment-Platform/blob/main/docs/demo.mp4",
+    "demo": "http://localhost:8501",
+    "presentation": "https://github.com/Golublip/TalentGraph-AI-Recruitment-Platform/raw/main/presentation/TalentGraph_AI.pdf",
+    "additional_assets": [
+      "docs/data_dictionary.md",
+      "docs/schema_analysis.md",
+      "evaluation/metrics.md",
+      "submission_metadata.yaml"
+    ]
+  }
+}
